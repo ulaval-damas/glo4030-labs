@@ -1,4 +1,4 @@
-from distutils.core import setup
+from setuptools import setup
 
 setup(
     name="deeplib",
@@ -13,7 +13,6 @@ setup(
         "scikit-learn",
         "graphviz",
         "ipython",
-        "gensim",
         "numpy",
         "scipy",
         "Pillow",

@@ -115,5 +115,5 @@ venv.bak/
 
 # Various logging
 lightning_logs/
-glo4030-labo9/
+glo4030-labo6/
 wandb/

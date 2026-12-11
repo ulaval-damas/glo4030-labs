@@ -62,10 +62,10 @@ Vous pouvez accéder aux laboratoires avec Google Colab à partir des liens suiv
 Il est possible d'exécuter les laboratoires à partir d'une installation locale. Il vous faudra idéalement
 une machine avec GPU. Les dépendances sont les suivantes:
 
-- pytorch: Voir le site web (http://pytorch.org/) pour plus détails concernant l'installation)
+- pytorch: voir le site web (http://pytorch.org/) pour plus de détails concernant l'installation
 - les dépendances du fichier `requirements.txt` (avec `pip install -r requirements.txt`)
 - `sudo apt install -y graphviz`
-- intaller JupyterLab `pip install jupyter`
+- installer JupyterLab `pip install jupyter`
 - lancer JupyterLab `jupyter lab`
 
 ## Utilisation de devcontainer pour `vscode`
