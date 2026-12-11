@@ -33,7 +33,7 @@ Le répertoire du cours est maintenant en raccourci dans votre dossier personnel
 
 1. Charger le module du cours en suivant [cette section](https://ul-ice-docs.s3.valeria.science/index.html#etape-3-chargement-du-module-personnalise-pour-le-cours) de la documentation.
    Cette étape est cruciale pour accéder à l'environnement virtuel des laboratoires.
-2. Copier le notebook du laboratoire du jour dans votre $HOME, e.g. `cp ~/GLO-4030/code/glo4030-labs/Laboratoire\ 1.ipynb ~/`.
+2. Copier le notebook du laboratoire du jour dans votre $HOME, e.g. `cp ~/GLO-4030/code/glo4030-labs/Laboratoire_1.ipynb ~/`.
    Cela vous permet de sauvegarder vos résultats et modifications.
 3. Pour démarrer le laboratoire, double-cliquer sur le notebook dans l'arborescence de fichier à gauche. Si vous ne voyez pas le fichier, rafraîchissez la page.
 
@@ -48,15 +48,14 @@ Il est possible d'utiliser Google Colab pour les laboratoires. Le seul prérequi
 Nous recommandons toutefois d'utiliser la plateforme ICE, qui donne accès à de meilleures ressources computationnelles.
 Vous pouvez accéder aux laboratoires avec Google Colab à partir des liens suivants:
 
-- [Laboratoire 1](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%201.ipynb)
-- [Laboratoire 2](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%202.ipynb)
-- [Laboratoire 3](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%203.ipynb)
-- [Laboratoire 4](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%204.ipynb)
-- [Laboratoire 5](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%205.ipynb)
-- [Laboratoire 6](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%206.ipynb)
-- [Laboratoire 7](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%207.ipynb)
-- [Laboratoire 8](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%208.ipynb)
-- [Laboratoire 9](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire%209.ipynb)
+- [Laboratoire 1](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_1.ipynb)
+- [Laboratoire 2](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_2.ipynb)
+- [Laboratoire 3](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_3.ipynb)
+- [Laboratoire 4](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_4.ipynb)
+- [Laboratoire 5](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_5.ipynb)
+- [Laboratoire 6](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_6.ipynb)
+- [Laboratoire 7](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_7.ipynb)
+- [Laboratoire 8](https://colab.research.google.com/github/ulaval-damas/glo4030-labs/blob/master/Laboratoire_8.ipynb)
 
 ## Installation locale
 
